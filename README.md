@@ -1,5 +1,7 @@
 ## Memory Allocator Implementation
-A simple memory allocator (malloc) implementation to learn about memory management. 
+A simple memory allocator implementation with benchmarking functionality to learn about memory management. 
+
+If you wanted to compile this for whatever reason, you can compile it using ```g++ -std=c++17 -O2 -DBENCH malloc.cpp -o malloc```, then running the executable malloc with ```./malloc```.
 
 ## Resources
 Of course, this wouldn't be possible without these resources:
